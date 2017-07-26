@@ -10,7 +10,7 @@ Welcome to the ParkingFinder wiki!
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
   * [MVP Milestones](#mvp-milestones)
     * [Week 1](#week-1)
-    * [Weekend](#Weekend)
+    * [Weekend](#Weekend-2)
     
 
 ---
